@@ -1,0 +1,55 @@
+{
+  "history": [
+    {
+      "epoch": 1,
+      "train_loss": 0.3774422758612139,
+      "val_loss": 0.2433079332113266,
+      "val_accuracy": 0.8868107845518581
+    },
+    {
+      "epoch": 2,
+      "train_loss": 0.20411820802195318,
+      "val_loss": 0.152210533618927,
+      "val_accuracy": 0.9412193344668448
+    },
+    {
+      "epoch": 3,
+      "train_loss": 0.1505408273174845,
+      "val_loss": 0.13182179629802704,
+      "val_accuracy": 0.9480204032062182
+    },
+    {
+      "epoch": 4,
+      "train_loss": 0.1302076537033607,
+      "val_loss": 0.12750627100467682,
+      "val_accuracy": 0.9466844789895555
+    },
+    {
+      "epoch": 5,
+      "train_loss": 0.11892788677380003,
+      "val_loss": 0.12158085405826569,
+      "val_accuracy": 0.951542385231965
+    }
+  ],
+  "test_metrics": {
+    "accuracy": 0.8939723167998358,
+    "precision_attack": 0.984142239308025,
+    "recall_attack": 0.8580454328353206,
+    "f1_attack": 0.9167782050306413,
+    "roc_auc": 0.9808517762575908,
+    "confusion_matrix": [
+      [
+        54350,
+        1650
+      ],
+      [
+        16941,
+        102400
+      ]
+    ],
+    "test_records": 175341,
+    "feature_count": 42,
+    "training_seconds": 49.33,
+    "device": "cpu"
+  }
+}
